@@ -398,6 +398,8 @@ implemented as active tools. Use approved account recovery, defensive password
 audit methods, and your organization's authorized security procedures.
 
 
+
+
     To pick up a draggable item, press the space bar.
     While dragging, use the arrow keys to move the item.
     Press space again to drop the item in its new position, or press escape to cancel.
