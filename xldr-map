@@ -656,16 +656,46 @@ else:
 # HAVE I BEEN PWNED
 # --------------------------------------------------
 
+
+# --------------------------------------------------
+# FREE EMAIL BREACH CHECK
+# --------------------------------------------------
+
 hibp_email_check() {
-    local encoded tmp status count
+    subsection "FREE EMAIL BREACH CHECK"
 
-    subsection "BREACH DATABASE — HAVE I BEEN PWNED"
+    info "No API key or payment required for manual lookup."
 
-    [[ -n "${HIBP_API_KEY:-}" ]] ||
-    {
-        warn "Skipped: no HIBP_API_KEY is configured."
-        return
-    }
+    log ""
+    log "Email being checked: $EMAIL"
+    log ""
+    log "Official free consumer lookup:"
+    log "https://haveibeenpwned.com/"
+    log ""
+
+    info "Open the website and enter your email address."
+
+    if command -v termux-open-url >/dev/null 2>&1; then
+        read -r -p "Open Have I Been Pwned? [y/N]: " answer
+
+        if [[ "$answer" =~ ^[Yy]$ ]]; then
+            termux-open-url "https://haveibeenpwned.com/"
+            ok "Website opened."
+        fi
+
+    elif command -v xdg-open >/dev/null 2>&1; then
+        read -r -p "Open Have I Been Pwned? [y/N]: " answer
+
+        if [[ "$answer" =~ ^[Yy]$ ]]; then
+            xdg-open "https://haveibeenpwned.com/" \
+                >/dev/null 2>&1 &
+            ok "Website opened."
+        fi
+    fi
+
+    warn "Manual lookup only. No automated breach result was retrieved."
+}
+
 
     need_cmd curl || return
 
