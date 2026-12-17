@@ -168,7 +168,7 @@ Choose and add a license before publishing or redistributing this project. Until
 
 Choose your operating system below and follow the corresponding installation instructions.
 
-## 1. Termux (Android)
+## 1. Termux
 
 **Requirements:** Termux and an internet connection.
 
