@@ -33,20 +33,13 @@ Table of contents
 - Troubleshooting
 - Uninstall
 - Features intentionally not included
-Install
-1. Download and extract xldr-map-termux.zip on your Android device.
-2. Open Termux and change into the extracted xldr-map directory. For example,
-   if the ZIP was extracted into Downloads:
-   cd ~/storage/downloads/xldr-map
-   The exact path depends on where your file manager extracted the ZIP. If
-   Termux cannot see shared storage yet, run termux-setup-storage and grant
-   the requested permission.
-3. Run the installer:
-   bash install-xldr-map.sh
-The installer updates Termux packages, installs the toolkit's base dependencies,
-places xldr-map in $PREFIX/bin, and creates the evil-wldrm command link.
-It also creates the configuration, backup, and report directories.
 
+  Install
+  1. Download the xldr-map-termux.zip for termux
+  2. Extract the zip
+  3. Move the files onto termux in files app
+  4. Run | bash install-xldr-map.sh |
+  
 Check the installation:
 xldr-map --version
 xldr-map --help
