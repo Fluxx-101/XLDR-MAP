@@ -186,6 +186,8 @@ cd xldr-map
 chmod +x xldr-map *.sh
 
 ./install-termux.sh
+
+cd ~
 ```
 
 ### Launch
@@ -214,6 +216,8 @@ cd xldr-map
 chmod +x xldr-map *.sh
 
 ./install-kali.sh
+
+cd ~
 ```
 
 ### Launch
@@ -242,6 +246,8 @@ cd xldr-map
 chmod +x xldr-map *.sh
 
 ./install-ubuntu.sh
+
+cd ~
 ```
 
 ### Launch
@@ -266,6 +272,8 @@ cd xldr-map
 chmod +x xldr-map *.sh
 
 ./install-linux.sh
+
+cd ~
 ```
 
 ### Launch
